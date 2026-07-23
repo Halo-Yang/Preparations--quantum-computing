@@ -1,0 +1,35 @@
+This is a tensorcircuit exercise.
+Adding a python environment and a tensorcircuit environment is necessary.
+Here is an example of the environment:
+--python : 3.12
+--packs:  tensorcircuit==0.12.0 
+                tencirchem==2024.11 
+                openfermion==1.6.1 
+                pyscf==2.7.0 
+                qiskit==0.46.2 
+                qiskit-terra==0.46.2 
+                qiskit-nature==0.7.2 
+                qiskit-algorithms==0.3.1 
+                cirq==1.6.1 
+                jax==0.7.0 
+                jaxlib==0.7.0 
+                optax==0.2.8 
+                opt_einsum==3.4.0 
+                "numpy>=1.24,<2" 
+                "scipy>=1.11,<2" 
+                networkx==3.6.1 
+                sympy==1.14.0 
+                symengine==0.13.0 
+                PyYAML==6.0.2 
+                python-dotenv==1.2.2 
+                tqdm==4.67.3 
+                matplotlib==3.10.5 
+                scikit-learn==1.7.1 
+                scikit-optimize==0.10.2 
+                pennylane==0.44.1 
+                pennylane_lightning==0.45.0 
+                autoray==0.8.2 
+                noisyopt==0.2.2 
+                tensornetwork-ng==0.5.1 
+                ase==3.28.0 
+                PubChemPy==1.0.5
